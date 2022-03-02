@@ -1,0 +1,1 @@
+Finished writing stub functions, demo.py, and boardgame.py library file. Tested shift registers and LEDs for part liveness, LEDs are not producing white light while lighting them in pure R G B works fine.
